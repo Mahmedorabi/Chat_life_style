@@ -27,7 +27,7 @@ if user_input:
         st.write(user_input)
 
     # Get response from LLM with streaming
-    api_key = "a9b1488abc31cbb2c718cb29d2af4bbbd7154fd6cf60b28d4ec65494b6771e2a"  # Replace with your API key
+    api_key = ""  # Replace with your API key
     with st.chat_message("assistant"):
         response_container = st.empty()
         full_response = ""
